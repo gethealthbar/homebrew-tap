@@ -5,7 +5,7 @@ cask "healthbar" do
   url "https://github.com/uditalias/HealthBar-app/releases/download/v#{version}/HealthBar-#{version}.dmg"
   name "HealthBar"
   desc "System monitor with a HUD shown while a shortcut is held"
-  homepage "https://uditalias.github.io/HealthBar-app/"
+  homepage "https://gethealthbar.app/"
 
   livecheck do
     url :url
