@@ -1,6 +1,6 @@
 # Homebrew tap for HealthBar
 
-[HealthBar](https://gethealthbar.app/) is a system monitor with a HUD for Macs with Apple silicon, macOS 15 or later.
+[HealthBar](https://gethealthbar.app/) is a system monitor with a HUD for Macs with macOS 15 or later, Apple silicon or Intel.
 
 Install:
 
