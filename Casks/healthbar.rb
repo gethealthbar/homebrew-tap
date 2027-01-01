@@ -1,8 +1,8 @@
 cask "healthbar" do
-  version "0.9.0"
-  sha256 "e75f8f6e8930ebf19c82cb3903c009727a45ff611b1dd56c5bcf85c7a00b1142"
+  version "0.10.0"
+  sha256 "7632dfa6aa1097422cd90df0ba0f56077f5a69377b166e27892aaa1d208e85f6"
 
-  url "https://github.com/uditalias/HealthBar-app/releases/download/v#{version}/HealthBar-#{version}.dmg"
+  url "https://github.com/gethealthbar/HealthBar-app/releases/download/v#{version}/HealthBar-#{version}.dmg"
   name "HealthBar"
   desc "System monitor with a HUD shown while a shortcut is held"
   homepage "https://gethealthbar.app/"
