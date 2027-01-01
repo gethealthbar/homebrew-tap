@@ -5,7 +5,7 @@
 Install:
 
 ```
-brew install --cask uditalias/tap/healthbar
+brew install --cask gethealthbar/tap/healthbar
 ```
 
 Update:
