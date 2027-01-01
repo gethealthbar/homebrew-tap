@@ -1,6 +1,6 @@
 cask "healthbar" do
-  version "0.8.0"
-  sha256 "ced7caa312324e29e08c6db91f27698e7c6549f3bcb510b8f07b60171df19b4f"
+  version "0.9.0"
+  sha256 "e75f8f6e8930ebf19c82cb3903c009727a45ff611b1dd56c5bcf85c7a00b1142"
 
   url "https://github.com/uditalias/HealthBar-app/releases/download/v#{version}/HealthBar-#{version}.dmg"
   name "HealthBar"
